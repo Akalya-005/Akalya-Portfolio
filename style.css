@@ -1,0 +1,408 @@
+/* ----------------------------------------------------------
+   GLOBAL RESET
+---------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* GLOBAL FONT */
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #000;
+    color: #E7ECEF;
+    display: flex;
+}
+/* ----------------------------------------------------------
+   SIDEBAR
+---------------------------------------------------------- */
+.sidebar {
+    width: 230px;
+    background: #274C77;
+    color: #E7ECEF;
+    height: 100vh;
+    padding: 35px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    border-right: 2px solid #1b3550;
+}
+
+.logo {
+    font-size: 34px;
+    text-align: center;
+    font-family: "Great Vibes", cursive;
+    margin-bottom: 45px;
+}
+
+.side-menu {
+    list-style: none;
+}
+
+.side-menu li {
+    margin: 22px 0;
+}
+
+.side-menu a {
+    text-decoration: none;
+    color: #E7ECEF;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    transition: 0.3s;
+}
+
+.side-menu a:hover,
+.side-menu .active {
+    color: #8B8C89;
+}
+
+
+.sidebar-social {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 18px;
+}
+
+.sidebar-social a i {
+    font-size: 20px;
+    color: #E7ECEF;
+    transition: 0.3s;
+}
+
+.sidebar-social a i:hover {
+    color: #8B8C89;
+    transform: scale(1.2);
+}
+
+
+/* ----------------------------------------------------------
+   MAIN CONTENT
+---------------------------------------------------------- */
+.main {
+    margin-left: 260px;
+    padding: 50px 60px;
+    width: calc(100% - 260px);
+}
+
+/* ----------------------------------------------------------
+   HOME SECTION
+---------------------------------------------------------- */
+.home-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 90vh;
+    position: relative;
+}
+
+.home-left {
+    width: 60%;
+}
+
+.home-left h1 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.highlight {
+    color: #274C77;
+}
+
+.home-left h2 {
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #E7ECEF;
+}
+
+#typing-text {
+    color: #274C77;
+    font-weight: 700;
+}
+
+.intro {
+    margin-top: 20px;
+    line-height: 1.7;
+    font-size: 17px;
+    max-width: 600px;
+}
+
+/* BUTTONS */
+.btn-group {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background: #274C77;
+    color: #E7ECEF;
+    padding: 12px 26px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #1d3657;
+}
+
+.btn-secondary {
+    border: 2px solid #274C77;
+    color: #274C77;
+    padding: 12px 26px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background: #274C77;
+    color: #E7ECEF;
+}
+
+/* ----------------------------------------------------------
+   PROFILE IMAGE
+---------------------------------------------------------- */
+.home-right {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 0 18px rgba(39, 76, 119, 0.45);
+}
+
+/* ----------------------------------------------------------
+   PAGE TITLES
+---------------------------------------------------------- */
+.section {
+    margin-top: 80px;
+    position: relative;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #274C77;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #274C77;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* ----------------------------------------------------------
+   ABOUT PAGE
+---------------------------------------------------------- */
+.section p {
+    line-height: 1.7;
+    margin-bottom: 18px;
+    font-size: 16px;
+    max-width: 850px;
+}
+
+/* ----------------------------------------------------------
+   SKILLS PAGE
+---------------------------------------------------------- */
+.skill {
+    margin-bottom: 25px;
+}
+
+.skill p {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.bar {
+    width: 100%;
+    height: 10px;
+    background: #8B8C89;
+    border-radius: 30px;
+}
+
+.bar span {
+    display: block;
+    height: 100%;
+    background: #274C77;
+    width: var(--w);
+    border-radius: 30px;
+    transition: width 1.5s ease;
+}
+
+/* ----------------------------------------------------------
+   EDUCATION & EXPERIENCE BOXES
+---------------------------------------------------------- */
+.edu-box,
+.exp-box {
+    background: #0D0D0D;
+    padding: 25px 30px;
+    border-radius: 12px;
+    border-left: 4px solid #274C77;
+    margin-bottom: 35px;
+}
+
+.exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.exp-header h3 {
+    font-size: 20px;
+    width: 75%;
+}
+
+.exp-date {
+    font-size: 14px;
+    color: #8B8C89;
+}
+
+.edu-box h4 {
+    color: #8B8C89;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.edu-box p,
+.exp-box p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #E7ECEF;
+}
+
+/* ----------------------------------------------------------
+   CONTACT PAGE
+---------------------------------------------------------- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.contact-card {
+    background: #0D0D0D;
+    padding: 20px 25px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #E7ECEF;
+    text-decoration: none;
+    border-left: 4px solid #274C77;
+    transition: 0.3s;
+}
+
+.contact-card i {
+    font-size: 28px;
+    color: #274C77;
+}
+
+.contact-card:hover {
+    background: #1a1a1a;
+    transform: translateY(-4px);
+}
+
+.whatsapp i {
+    color: #25D366 !important;
+}
+
+/* ----------------------------------------------------------
+   PROJECTS PAGE
+   (All images same size, responsive)
+---------------------------------------------------------- */
+.project-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    background: #0D0D0D;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 4px solid #274C77;
+    margin-bottom: 30px;
+    width: 88%;
+    max-width: 1100px;
+}
+
+.project-img {
+    width: 100%;          /* take full width of left side of card */
+    max-width: 360px;     /* cap size so it doesn’t grow too big */
+    height: auto;         /* let height grow naturally */
+    object-fit: contain;  /* fit inside box without cropping [web:20] */
+    border-radius: 12px;
+    flex-shrink: 0;
+    background: #111;
+    border: 2px solid #1b3550;
+    box-shadow: 0 0 10px rgba(39, 76, 119, 0.4);
+}
+
+.project-info {
+    flex: 1;
+}
+
+.project-info h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    font-size: 15px;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* ----------------------------------------------------------
+   FLOATING ICONS
+---------------------------------------------------------- */
+.floating-icons {
+    position: absolute;
+    top: -70px; 
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.home-page .floating-icons {
+    top: -20px !important;
+}
+
+.floating-icons i {
+    font-size: 40px;
+    opacity: 0.85;
+    animation: floatUp 6s infinite ease-in-out;
+}
+
+.python { color: #3776AB; }
+.java { color: #E76F00; }
+.brain { color: #FFD43B; }
+.robot { color: #7FDBFF; }
+.mongo { color: #4DB33D; }
+.html { color: #E34F26; }
+.css { color: #264DE4; }
+.js { color: #F7DF1E; }
+
+@keyframes floatUp {
+    0%   { transform: translateY(0);   opacity: 0.7; }
+    50%  { transform: translateY(-25px); opacity: 1; }
+    100% { transform: translateY(0);   opacity: 0.7; }
+}
